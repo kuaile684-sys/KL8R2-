@@ -4,6 +4,7 @@ This repository is dedicated to the R2 reconstruction line: source code, specifi
 
 ## Current delivery
 
+- Original KL8 historical CSV: `data/raw/kl8.csv` (2,126 records; source blob SHA preserved; see `deliverables/M2-00A/CSV-ORIGINAL-DELIVERY.md`)
 - V2.0 P2 CSV schema repair evidence: `deliverables/V2.0/P2/`
 - Expected archive: `R2-F11-REBUILT-V2.0-P2.zip`
 - Expected archive SHA256: `8e32c1bb2d9819caebf09fa07822c9820fd1f565c472a5e05f030d25f6044808`

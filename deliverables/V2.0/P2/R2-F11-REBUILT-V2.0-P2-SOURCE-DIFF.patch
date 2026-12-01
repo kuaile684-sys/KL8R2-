@@ -1,0 +1,82 @@
+--- /mnt/data/R2-F11-REBUILT-V2.0-P2/original/R2-F11-REBUILT-V2.0/src/r2_f11/io.py	2026-12-01 16:57:55.000000000 +0000
++++ /mnt/data/R2-F11-REBUILT-V2.0-P2/work/R2-F11-REBUILT-V2.0/src/r2_f11/io.py	2026-12-01 19:03:22.817897938 +0000
+@@ -10,8 +10,10 @@
+     try:
+         with open(path, "r", encoding="utf-8-sig", newline="") as stream:
+             reader = csv.DictReader(stream)
+-            if reader.fieldnames is None or any(name not in reader.fieldnames for name in REQUIRED_COLUMNS):
+-                raise InputValidationError("CSV must contain issue,date,numbers columns")
++            # Enforce the exact ordered schema. Tuple equality also rejects
++            # duplicate names, missing columns, and additional named columns.
++            if reader.fieldnames is None or tuple(reader.fieldnames) != REQUIRED_COLUMNS:
++                raise InputValidationError("CSV header must be exactly: issue,date,numbers")
+             for line_number, row in enumerate(reader, start=2):
+                 if None in row or any(row.get(key) is None for key in REQUIRED_COLUMNS):
+                     raise InputValidationError(f"CSV line {line_number}: missing or extra columns")
+--- /mnt/data/R2-F11-REBUILT-V2.0-P2/original/R2-F11-REBUILT-V2.0/tests/test_r2_f11.py	2026-12-01 17:01:13.000000000 +0000
++++ /mnt/data/R2-F11-REBUILT-V2.0-P2/work/R2-F11-REBUILT-V2.0/tests/test_r2_f11.py	2026-12-01 19:03:22.819320142 +0000
+@@ -13,6 +13,7 @@
+ 
+ from r2_f11.core import InputValidationError, score_next, validate_history
+ from r2_f11.tickets import generate_8_number_tickets
++from r2_f11.io import read_history_csv
+ from reference_impl import reference_score
+
+
+@@ -238,5 +239,48 @@
+             self.assertAlmostEqual(result["scores"][number], expected, delta=1e-14)
+
+
++    def _write_raw_csv(self, content):
++        handle = tempfile.NamedTemporaryFile("w", encoding="utf-8", newline="", delete=False, suffix=".csv")
++        handle.write(content)
++        handle.close()
++        self.addCleanup(lambda: os.path.exists(handle.name) and os.unlink(handle.name))
++        return handle.name
++
++    def test_44_csv_exact_header_accepted(self):
++        path = self._write_csv(history())
++        self.assertEqual(len(read_history_csv(path)), 3)
++
++    def test_45_csv_missing_header_column_rejected(self):
++        row = history()[0]
++        content = "issue,date
+" + f"{row['issue']},{row['date']}
+"
++        path = self._write_raw_csv(content)
++        with self.assertRaises(InputValidationError):
++            read_history_csv(path)
++
++    def test_46_csv_extra_named_header_column_rejected(self):
++        row = history()[0]
++        numbers = ";".join(map(str, row["draw"]))
++        content = "issue,date,numbers,extra
+" + f"{row['issue']},{row['date']},{numbers},x
+"
++        path = self._write_raw_csv(content)
++        with self.assertRaises(InputValidationError):
++            read_history_csv(path)
++
++    def test_47_csv_duplicate_header_name_rejected(self):
++        row = history()[0]
++        numbers = ";".join(map(str, row["draw"]))
++        content = "issue,date,numbers,numbers
+" + f"{row['issue']},{row['date']},{numbers},{numbers}
+"
++        path = self._write_raw_csv(content)
++        with self.assertRaises(InputValidationError):
++            read_history_csv(path)
++
++    def test_48_csv_extra_unheaded_field_rejected(self):
++        row = history()[0]
++        numbers = ";".join(map(str, row["draw"]))
++        content = "issue,date,numbers
+" + f"{row['issue']},{row['date']},{numbers},unexpected
+"
++        path = self._write_raw_csv(content)
++        with self.assertRaises(InputValidationError):
++            read_history_csv(path)
++
++
+ if __name__ == "__main__":
+     unittest.main(verbosity=2)

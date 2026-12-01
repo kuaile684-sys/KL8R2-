@@ -1,0 +1,53 @@
+test_01_valid_history_allows_issue_gaps (test_r2_f11.TestR2F11.test_01_valid_history_allows_issue_gaps) ... ok
+test_02_all_80_scores_present (test_r2_f11.TestR2F11.test_02_all_80_scores_present) ... ok
+test_03_latest_draw_has_190_pairs (test_r2_f11.TestR2F11.test_03_latest_draw_has_190_pairs) ... ok
+test_04_transition_count (test_r2_f11.TestR2F11.test_04_transition_count) ... ok
+test_05_constants_frozen (test_r2_f11.TestR2F11.test_05_constants_frozen) ... ok
+test_06_independent_reference_scores_match_all_numbers (test_r2_f11.TestR2F11.test_06_independent_reference_scores_match_all_numbers) ... ok
+test_07_top11_has_eleven_unique_values (test_r2_f11.TestR2F11.test_07_top11_has_eleven_unique_values) ... ok
+test_08_ranking_descending_scores (test_r2_f11.TestR2F11.test_08_ranking_descending_scores) ... ok
+test_09_tie_break_is_ascending (test_r2_f11.TestR2F11.test_09_tie_break_is_ascending) ... ok
+test_10_target_must_be_later (test_r2_f11.TestR2F11.test_10_target_must_be_later) ... ok
+test_11_target_must_be_later_than_all_history (test_r2_f11.TestR2F11.test_11_target_must_be_later_than_all_history) ... ok
+test_12_history_requires_at_least_two_draws (test_r2_f11.TestR2F11.test_12_history_requires_at_least_two_draws) ... ok
+test_13_first_date_missing (test_r2_f11.TestR2F11.test_13_first_date_missing) ... ok
+test_14_middle_date_missing (test_r2_f11.TestR2F11.test_14_middle_date_missing) ... ok
+test_15_last_date_missing (test_r2_f11.TestR2F11.test_15_last_date_missing) ... ok
+test_16_date_format_strict (test_r2_f11.TestR2F11.test_16_date_format_strict) ... ok
+test_17_invalid_calendar_date (test_r2_f11.TestR2F11.test_17_invalid_calendar_date) ... ok
+test_18_duplicate_dates (test_r2_f11.TestR2F11.test_18_duplicate_dates) ... ok
+test_19_dates_reversed (test_r2_f11.TestR2F11.test_19_dates_reversed) ... ok
+test_20_issue_date_order_mismatch (test_r2_f11.TestR2F11.test_20_issue_date_order_mismatch) ... ok
+test_21_issue_numbers_must_increase (test_r2_f11.TestR2F11.test_21_issue_numbers_must_increase) ... ok
+test_22_draw_exactly_twenty (test_r2_f11.TestR2F11.test_22_draw_exactly_twenty) ... ok
+test_23_draw_rejects_extra_number (test_r2_f11.TestR2F11.test_23_draw_rejects_extra_number) ... ok
+test_24_draw_rejects_duplicate (test_r2_f11.TestR2F11.test_24_draw_rejects_duplicate) ... ok
+test_25_draw_rejects_zero (test_r2_f11.TestR2F11.test_25_draw_rejects_zero) ... ok
+test_26_draw_rejects_81 (test_r2_f11.TestR2F11.test_26_draw_rejects_81) ... ok
+test_27_draw_rejects_float (test_r2_f11.TestR2F11.test_27_draw_rejects_float) ... ok
+test_28_draw_rejects_boolean (test_r2_f11.TestR2F11.test_28_draw_rejects_boolean) ... ok
+test_29_core_is_deterministic_and_target_metadata_only (test_r2_f11.TestR2F11.test_29_core_is_deterministic_and_target_metadata_only) ... ok
+test_30_tickets_exactly_165 (test_r2_f11.TestR2F11.test_30_tickets_exactly_165) ... ok
+test_31_each_ticket_has_eight_unique_numbers (test_r2_f11.TestR2F11.test_31_each_ticket_has_eight_unique_numbers) ... ok
+test_32_tickets_are_unique (test_r2_f11.TestR2F11.test_32_tickets_are_unique) ... ok
+test_33_tickets_reject_wrong_input_size (test_r2_f11.TestR2F11.test_33_tickets_reject_wrong_input_size) ... ok
+test_34_ticket_module_does_not_change_core_output (test_r2_f11.TestR2F11.test_34_ticket_module_does_not_change_core_output) ... ok
+test_35_cli_accepts_valid_history (test_r2_f11.TestR2F11.test_35_cli_accepts_valid_history) ... ok
+test_36_cli_rejects_missing_date (test_r2_f11.TestR2F11.test_36_cli_rejects_missing_date) ... ok
+test_37_cli_rejects_date_whitespace (test_r2_f11.TestR2F11.test_37_cli_rejects_date_whitespace) ... ok
+test_38_cli_rejects_date_order_mismatch (test_r2_f11.TestR2F11.test_38_cli_rejects_date_order_mismatch) ... ok
+test_39_cli_rejects_invalid_calendar_date (test_r2_f11.TestR2F11.test_39_cli_rejects_invalid_calendar_date) ... ok
+test_40_cli_rejects_non_later_target (test_r2_f11.TestR2F11.test_40_cli_rejects_non_later_target) ... ok
+test_41_core_has_no_ticket_module_dependency (test_r2_f11.TestR2F11.test_41_core_has_no_ticket_module_dependency) ... ok
+test_42_reference_does_not_import_production_core (test_r2_f11.TestR2F11.test_42_reference_does_not_import_production_core) ... ok
+test_43_beta_formula_exact_for_single_transition (test_r2_f11.TestR2F11.test_43_beta_formula_exact_for_single_transition) ... ok
+test_44_csv_exact_header_accepted (test_r2_f11.TestR2F11.test_44_csv_exact_header_accepted) ... ok
+test_45_csv_missing_header_column_rejected (test_r2_f11.TestR2F11.test_45_csv_missing_header_column_rejected) ... ok
+test_46_csv_extra_named_header_column_rejected (test_r2_f11.TestR2F11.test_46_csv_extra_named_header_column_rejected) ... ok
+test_47_csv_duplicate_header_name_rejected (test_r2_f11.TestR2F11.test_47_csv_duplicate_header_name_rejected) ... ok
+test_48_csv_extra_unheaded_field_rejected (test_r2_f11.TestR2F11.test_48_csv_extra_unheaded_field_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 4.346s
+
+OK

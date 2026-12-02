@@ -1,11 +1,12 @@
 {
   "task": "R2-F11-M2-03-PHASE5",
-  "checked_at": "2026-12-03T06:42:00+08:00",
+  "checked_at": "2026-12-03T07:29:20+08:00",
   "overall_status": "BLOCKED",
   "p0_summary": {
-    "PASS": 10,
+    "PASS": 11,
     "FAIL": 0,
-    "NOT RUN": 1
+    "NOT RUN": 1,
+    "UNKNOWN": 0
   },
   "p0_checks": {
     "p0_1_p2_hash": "PASS",
@@ -18,7 +19,8 @@
     "p0_8_source_conflict_guard": "PASS",
     "p0_9_scheduled_run": "NOT RUN",
     "p0_10_failure_retry_idempotency": "PASS",
-    "p0_11_restart_persistence": "PASS"
+    "p0_11_restart_persistence": "PASS",
+    "p0_12_sales_cutoff_compliance": "PASS"
   },
   "formal_launch_allowed": false,
   "p1_status": "NOT RUN",
@@ -31,7 +33,10 @@
     "cron": "0 17 * * *",
     "timezone": "Asia/Shanghai",
     "first_run_at": "2026-12-03T17:00:00+08:00",
-    "first_run_status": "NOT RUN"
+    "first_run_status": "NOT RUN YET",
+    "current_last_run_id": "4b7f54e9-8bc4-46be-a775-f271fd119a86",
+    "current_last_run_status": "stopped",
+    "current_last_run_classification": "Pre-schedule run; not the scheduled 17:00 execution; no outputs."
   },
   "deepnote_capacity_blocker": "Team Trial parallel-running-project limit reached; no upgrade attempted.",
   "latest_official_draw": {
@@ -63,5 +68,15 @@
   },
   "automatic_verification_cycle": "NOT DEPLOYED",
   "formal_prediction_schedule": "NOT CREATED",
-  "formal_runner_scope": "P0/P1-gated single-period prediction writer only"
+  "formal_runner_scope": "P0/P1-gated single-period prediction writer only",
+  "sales_cutoff": {
+    "status": "PASS",
+    "time": "20:50",
+    "timezone": "Asia/Shanghai",
+    "utc_offset": "+08:00",
+    "draw_time": "21:30",
+    "holiday_adjustment": "Market-closure days stop sales and draws; official adjustments must be announced in advance; check official notice for every target date.",
+    "evidence_file": "m2_03_phase5/SALES_CUTOFF_EVIDENCE.md"
+  },
+  "automation_check_scheduled": "2026-12-03T17:10:00+08:00"
 }

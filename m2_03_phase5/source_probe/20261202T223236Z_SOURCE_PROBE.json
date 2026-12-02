@@ -1,0 +1,155 @@
+{
+  "checked_at_utc": "2026-12-02T22:32:46.040778+00:00",
+  "checked_at_shanghai": "2026-12-03T06:32:46.047938+08:00",
+  "p2": {
+    "sha256": "8e32c1bb2d9819caebf09fa07822c9820fd1f565c472a5e05f030d25f6044808",
+    "expected_sha256": "8e32c1bb2d9819caebf09fa07822c9820fd1f565c472a5e05f030d25f6044808",
+    "zip_integrity": "PASS"
+  },
+  "sources": {
+    "shanghai": {
+      "source_id": "shanghai_fucai",
+      "url": "https://www.swlc.net.cn/lottery/kl8.html?limit=50&view=previous",
+      "http_status": 200,
+      "requested_at": "2026-12-02T22:32:36.818505+00:00",
+      "retrieved_at": "2026-12-02T22:32:38.343464+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "raw_response_hash": "6f77dcb178fa76098c23f61c9a5eaff1712efbe81495c50bbc3494e277bb41e1",
+      "raw_path": "m2_03_phase5/source_probe/20261202T223236Z_shanghai.html",
+      "bytes": 42374
+    },
+    "guangxi_page1": {
+      "source_id": "guangxi_fucai",
+      "url": "https://www.gxcaipiao.com.cn/notice/list/kl8/1.html",
+      "http_status": 200,
+      "requested_at": "2026-12-02T22:32:38.883585+00:00",
+      "retrieved_at": "2026-12-02T22:32:41.139662+00:00",
+      "content_type": "text/html",
+      "raw_response_hash": "ad753384a99a0d9ac6ea32c802a7bc919acddb4b11ea4987c78d8c8c6abefa4e",
+      "raw_path": "m2_03_phase5/source_probe/20261202T223236Z_guangxi_page1.html",
+      "bytes": 32677
+    },
+    "guangxi_page2": {
+      "source_id": "guangxi_fucai",
+      "url": "https://www.gxcaipiao.com.cn/notice/list/kl8/2.html",
+      "http_status": 200,
+      "requested_at": "2026-12-02T22:32:41.485213+00:00",
+      "retrieved_at": "2026-12-02T22:32:43.547603+00:00",
+      "content_type": "text/html;charset=UTF-8",
+      "raw_response_hash": "c351fef2ba1d61bef655c9ac43c2518989a3971b43b5f4d11ba80c2e3b06463a",
+      "raw_path": "m2_03_phase5/source_probe/20261202T223236Z_guangxi_page2.html",
+      "bytes": 32685
+    },
+    "zhejiang_current": {
+      "source_id": "zhejiang_fucai",
+      "url": "https://zjflcp.zjol.com.cn/fcweb/index.html",
+      "http_status": 200,
+      "requested_at": "2026-12-02T22:32:43.892731+00:00",
+      "retrieved_at": "2026-12-02T22:32:45.158706+00:00",
+      "content_type": "text/html;charset=UTF-8",
+      "raw_response_hash": "9fa5febfc342f86e3c41f1b93b359b1c167231368b691ef609543aca6246fc02",
+      "raw_path": "m2_03_phase5/source_probe/20261202T223236Z_zhejiang_current.html",
+      "bytes": 8695
+    }
+  },
+  "parsed_rows": {
+    "shanghai": 50,
+    "guangxi": 40,
+    "zhejiang": 1
+  },
+  "latest_by_source": {
+    "shanghai": {
+      "issue": "2026322",
+      "draw_date": "2026-12-02",
+      "numbers": [
+        2,
+        8,
+        9,
+        16,
+        18,
+        19,
+        21,
+        25,
+        26,
+        27,
+        33,
+        42,
+        46,
+        48,
+        51,
+        58,
+        74,
+        77,
+        79,
+        80
+      ],
+      "source_id": "shanghai_fucai"
+    },
+    "guangxi": {
+      "issue": "2026322",
+      "draw_date": "2026-12-02",
+      "numbers": [
+        2,
+        8,
+        9,
+        16,
+        18,
+        19,
+        21,
+        25,
+        26,
+        27,
+        33,
+        42,
+        46,
+        48,
+        51,
+        58,
+        74,
+        77,
+        79,
+        80
+      ],
+      "source_id": "guangxi_fucai"
+    },
+    "zhejiang": {
+      "issue": "2026322",
+      "draw_date": "2026-12-02",
+      "numbers": [
+        2,
+        8,
+        9,
+        16,
+        18,
+        19,
+        21,
+        25,
+        26,
+        27,
+        33,
+        42,
+        46,
+        48,
+        51,
+        58,
+        74,
+        77,
+        79,
+        80
+      ],
+      "source_id": "zhejiang_fucai"
+    }
+  },
+  "shared_shanghai_guangxi_issues": 40,
+  "latest_issue": "2026322",
+  "latest_issue_source_status": "CROSS_VERIFIED",
+  "latest_issue_sources": [
+    "shanghai_fucai",
+    "guangxi_fucai",
+    "zhejiang_fucai"
+  ],
+  "cross_verified_latest": true,
+  "conflict_issues": [],
+  "formal_prediction_records_written": 0,
+  "formal_blindtest_N": 0
+}

@@ -1,0 +1,16 @@
+{
+  "task": "R2-F11-M2-03-PHASE5",
+  "registry_notebook_id": "b8f92f8c12304b69901650fe38f9291b",
+  "method": "SHA256 from Deepnote block contentHash; each block was created from the exact corresponding project file content; notebook was not executed.",
+  "files": {
+    "m2_03_phase5/source_probe.py": "a06a16eae10de8cd7489f5cd6e706ebb18204562a46095d45e9a38211a8c5e5d",
+    "m2_03_phase5/build_history.py": "d387ed8ab4736614485681fb84ccc01ea660c0f02d44778f4acb394c1274fd9f",
+    "m2_03_phase5/formal_ledger.py": "771022fbd408c0ddc04df1bad9390e9c0591ea64b50c44045af8d1c4a38d6683",
+    "m2_03_phase5/formal_runner.py": "e8b90693b58dcdecc9c1723c7012f3ca62a53666e949d6646098298b1db27c4e",
+    "m2_03_phase5/test_formal_ledger.py": "4ef45a2f46d8c5be1498f6bb608b39202ed7d79479c7f40d12d8e58b6a84dbec",
+    "m2_03_phase5/data/official_history_through_2026322.csv": "7200b523444abafb7fd68e0ef38c2e0f89c9037886e7c5f35a8e3037ce38f943",
+    "m2_03_phase5/data/HISTORY_UPDATE_MANIFEST.json": "396663aa5ca41d312e7adf27845b825cb03fe03783969d33443dc03193070145",
+    "m2_03_phase5/source_probe/20261202T223236Z_SOURCE_PROBE.json": "442609c82c82e68c9b5ab70abee5db0a5e19845dbf8b1b08228be5ce67d153ae",
+    "inputs/R2-F11-REBUILT-V2.0-P2-2.zip": "8e32c1bb2d9819caebf09fa07822c9820fd1f565c472a5e05f030d25f6044808"
+  }
+}

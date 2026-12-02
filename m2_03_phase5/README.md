@@ -34,3 +34,7 @@ A daily Deepnote read-only P0 source-check schedule is configured for 17:00 Asia
 - Source probe: `M2-03-PHASE5｜正式启动P0只读实测`
 - Ledger tests: `M2-03-PHASE5｜正式账本隔离与故障安全测试`
 - History update: `M2-03-PHASE5｜历史数据增量交叉核验`
+
+## Automation status
+
+Only the read-only P0 preflight schedule is configured. The formal prediction schedule and automatic post-draw verification cycle are **not deployed**. The single-period formal runner is guarded code only and has not been invoked on a real target.

@@ -170,3 +170,17 @@ Deepnote计划和账单详情在当前连接器中不可读取；本轮未发生
 - `formal_runner.py`目前是P0/P1门禁后的单期预测写入器；`FormalLedger.verify_prediction()`提供正式核验写入原语，但本阶段尚未把官方开奖获取、待核验队列、自动核验、每日预测编排整合成正式生产循环。
 - 因P0-9尚未实测通过，且P1未正式确认，未创建正式预测Schedule，也未启动自动开奖核验。
 - 因此本阶段不能宣称“正式盲测已启动”或“连续自动运行已验收”。
+
+## 12. PHASE5源码SHA256
+
+已创建未执行的代码哈希登记Notebook：`b8f92f8c12304b69901650fe38f9291b`。每个代码块均由对应项目文件的完整内容直接创建，记录其contentHash：
+
+| 文件 | SHA256 |
+|---|---|
+| `source_probe.py` | `a06a16eae10de8cd7489f5cd6e706ebb18204562a46095d45e9a38211a8c5e5d` |
+| `build_history.py` | `d387ed8ab4736614485681fb84ccc01ea660c0f02d44778f4acb394c1274fd9f` |
+| `formal_ledger.py` | `771022fbd408c0ddc04df1bad9390e9c0591ea64b50c44045af8d1c4a38d6683` |
+| `formal_runner.py` | `e8b90693b58dcdecc9c1723c7012f3ca62a53666e949d6646098298b1db27c4e` |
+| `test_formal_ledger.py` | `4ef45a2f46d8c5be1498f6bb608b39202ed7d79479c7f40d12d8e58b6a84dbec` |
+
+完整清单：`m2_03_phase5/PHASE5_CODE_HASHES.json`。历史输入、官方探测报告及冻结P2 ZIP哈希也列于该文件。

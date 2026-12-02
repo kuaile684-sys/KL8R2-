@@ -60,5 +60,8 @@
   "test_results": {
     "formal_ledger_isolated_tests": "19 PASS / 0 FAIL",
     "run_id": "79eaa449-a7c2-4538-bdd8-e240aeb9d71f"
-  }
+  },
+  "automatic_verification_cycle": "NOT DEPLOYED",
+  "formal_prediction_schedule": "NOT CREATED",
+  "formal_runner_scope": "P0/P1-gated single-period prediction writer only"
 }

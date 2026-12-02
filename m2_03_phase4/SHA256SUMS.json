@@ -1,0 +1,17 @@
+{
+  "algorithm": "SHA-256",
+  "scope": "Phase 4 source, report, machine results, final run evidence and persistent simulation ledger; manifest excludes itself.",
+  "files": {
+    "m2_03_phase4/blindtest_system.py": "d828c1ea240b899524b1d9280dfc0a73d3da8bdf6de51ba63e3d98b092569a75",
+    "m2_03_phase4/README.md": "7317f29f84c14395d9388463acfcae2f61458c8c7c9cdc6ecc519e1c23dd03cb",
+    "m2_03_phase4/PHASE4_REPORT.md": "52671acbc9e32a78584ee2d6e1ee9ea1690408f05f2d260ace8565486d91fb03",
+    "m2_03_phase4/PHASE4_RESULTS.json": "fc43235961d0e637a5b90a87ddab5953b49f3e25ecabff0909d9b4f9fdff1b6c",
+    "m2_03_phase4/runs/77668a16-1e17-4f96-a755-26375bb091c0/SIMULATION_RUN_LOG.json": "10fb584a73f557756a5f78ac0c1cfbbddcf339dea452affabe9757e43a4c805c",
+    "m2_03_phase4/runs/77668a16-1e17-4f96-a755-26375bb091c0/PREDICTION_SAMPLE.json": "7869f8c60c0b8a677c1108e3184dae49d4df4d87a0effc267c71846e7f5c4dce",
+    "m2_03_phase4/runs/77668a16-1e17-4f96-a755-26375bb091c0/VERIFICATION_SAMPLE.json": "766b4a758b963436a239f227ba5af6b6c9cc6eafd09870863bde0a6a142fb8cc",
+    "m2_03_phase4/runs/77668a16-1e17-4f96-a755-26375bb091c0/CUMULATIVE_STATISTICS.json": "d0f84a495d87885763ce9db2caefc91bb11954752f99b13d380285ea0f1ee4cf",
+    "m2_03_phase4/runs/77668a16-1e17-4f96-a755-26375bb091c0/SHA256SUMS.json": "d0030b45fa81562d902425e6ba83a589dce85002de70459aca46095134fece5e",
+    "m2_03_phase4/runs/77668a16-1e17-4f96-a755-26375bb091c0/simulation_ledger_snapshot.sqlite3": "df80b66689ea16ab43956933846e1deeb0604df1adfabd1e2327f947107fc574",
+    "m2_03_phase4/data/simulation_ledger.sqlite3": "df80b66689ea16ab43956933846e1deeb0604df1adfabd1e2327f947107fc574"
+  }
+}

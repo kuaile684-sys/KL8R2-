@@ -49,3 +49,12 @@ Deepnote项目：9eef0bbf-5313-43cb-8a21-e9c02b147b4c
 仓库：kuaile684-sys/KL8R2-
 分支：m2-03-phase5-prelaunch-blocked
 本次PHASE5代码、派生历史CSV、来源报告、状态和进度记录已备份至该分支。更新前分支提交：7244027cab982a99ff9113662e66864794e0300d。正式SQLite账本和原始HTML响应仍保存在Deepnote项目中；GitHub提交的是代码、派生CSV、哈希清单和必要报告，不包含SQLite二进制文件或P2冻结ZIP。
+
+## PHASE5源码SHA256
+登记Notebook：b8f92f8c12304b69901650fe38f9291b（不执行）。
+- source_probe.py: a06a16eae10de8cd7489f5cd6e706ebb18204562a46095d45e9a38211a8c5e5d
+- build_history.py: d387ed8ab4736614485681fb84ccc01ea660c0f02d44778f4acb394c1274fd9f
+- formal_ledger.py: 771022fbd408c0ddc04df1bad9390e9c0591ea64b50c44045af8d1c4a38d6683
+- formal_runner.py: e8b90693b58dcdecc9c1723c7012f3ca62a53666e949d6646098298b1db27c4e
+- test_formal_ledger.py: 4ef45a2f46d8c5be1498f6bb608b39202ed7d79479c7f40d12d8e58b6a84dbec
+清单文件：m2_03_phase5/PHASE5_CODE_HASHES.json

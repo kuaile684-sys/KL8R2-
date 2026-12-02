@@ -1,0 +1,28 @@
+{
+  "generated_prediction_periods": 9,
+  "verified_periods": 6,
+  "average_hit_count": 6.0,
+  "hit_count_distribution_0_to_11": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 6,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0
+  },
+  "rate_at_least_4": 1.0,
+  "rate_at_least_5": 1.0,
+  "rate_at_least_6": 1.0,
+  "rate_at_least_7": 0.0,
+  "unverified_periods": 3,
+  "data_exception_and_failure_events": 12,
+  "record_type": "SIMULATION_ONLY",
+  "formal_prediction_records": 0,
+  "formal_blindtest_N": 0
+}

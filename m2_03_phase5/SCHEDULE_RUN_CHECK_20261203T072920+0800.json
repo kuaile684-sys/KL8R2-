@@ -1,0 +1,61 @@
+{
+  "task": "R2-F11-M2-03-PHASE5",
+  "checked_at": "2026-12-03T07:29:20+08:00",
+  "schedule": {
+    "id": "34336",
+    "notebook_id": "69c91a7db6de4948b44c02ca5ffee3c9",
+    "enabled": true,
+    "paused": false,
+    "cron": "0 17 * * *",
+    "timezone": "Asia/Shanghai",
+    "first_scheduled_at": "2026-12-03T17:00:00+08:00",
+    "scheduled_run_status": "NOT RUN YET"
+  },
+  "notebook": {
+    "last_run_id": "4b7f54e9-8bc4-46be-a775-f271fd119a86",
+    "last_run_at": "2026-12-03T06:39:56.822+08:00"
+  },
+  "prior_non_schedule_run": {
+    "run_id": "4b7f54e9-8bc4-46be-a775-f271fd119a86",
+    "created_at": "2026-12-03T06:39:56.822+08:00",
+    "completed_at": "2026-12-03T06:39:56.898+08:00",
+    "status": "stopped",
+    "error": null,
+    "snapshot_status": "available",
+    "code_block_outputs": 0,
+    "classification": "NOT THE 17:00 SCHEDULED RUN; no source evidence produced"
+  },
+  "previous_historical_probe": {
+    "source_probe_time": "2026-12-03T06:32:46+08:00",
+    "shanghai_http": 200,
+    "guangxi_http": 200,
+    "zhejiang_http": 200,
+    "national_cwl_api_http": 403,
+    "latest_issue": "2026322",
+    "draw_date": "2026-12-02",
+    "number_validation": "20 distinct integers in range 1..80; three provincial official sources agree",
+    "classification": "HISTORICAL PRE-SCHEDULE PROBE; NOT EVIDENCE OF THE 17:00 SCHEDULE RUN"
+  },
+  "sales_cutoff": {
+    "status": "PASS",
+    "time": "20:50",
+    "timezone": "Asia/Shanghai",
+    "utc_offset": "+08:00",
+    "draw_time": "21:30",
+    "interval_minutes": 40,
+    "next_period_sales_approx": "21:05",
+    "evidence": [
+      "https://mzj.gz.gov.cn/gzfcw/tzgg/content/post_10766004.html",
+      "https://mzj.gz.gov.cn/gzfcw/tzgg/content/post_9698741.html",
+      "https://www.jiangmen.gov.cn/bmpd/jmsmzj/mzzl/flcp/content/post_2213791.html",
+      "https://www.samr.gov.cn/xw/zj/art/2025/art_216d51935cb545a6bbbd68989ced5925.html",
+      "https://www.mof.gov.cn/gp/xxgkml/zhs/202512/t20251225_3980248.htm",
+      "https://www.gxcaipiao.com.cn/rule/kl8.html"
+    ],
+    "holiday_rule": "Market-closure days stop sales and draws; official agencies must announce game-specific schedule adjustments in advance. Check applicable official notices for each target date."
+  },
+  "formal_prediction_generated": false,
+  "formal_ledger_write": false,
+  "formal_prediction_records": 0,
+  "formal_blindtest_N": 0
+}

@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-12-02T22:35:17.917970+00:00",
+  "base_file": "results/M2-01/input_normalized_issue_date_numbers.csv",
+  "base_sha256": "67909ee648d416872b25c885214e74d0534a3bf04e1c3c370b260dbcb778e94a",
+  "base_rows": 2126,
+  "base_range": [
+    "2020001",
+    "2026305"
+  ],
+  "recent_file": "data/kl8_2026-11-16_to_2026-11-30.csv",
+  "recent_sha256": "3c741cb729a289de8e4f8fe7ea2f174d4dc4bc3f137f4d8023a65946f9eaae26",
+  "recent_rows": 15,
+  "official_probe_report": "m2_03_phase5/source_probe/20261202T223236Z_SOURCE_PROBE.json",
+  "official_probe_sha256": "442609c82c82e68c9b5ab70abee5db0a5e19845dbf8b1b08228be5ce67d153ae",
+  "shanghai_rows": 50,
+  "guangxi_rows": 40,
+  "shared_cross_verified": 40,
+  "base_official_overlap_checked": 23,
+  "recent_official_rows_checked": 15,
+  "official_increment_rows": 17,
+  "official_increment_range": [
+    "2026306",
+    "2026322"
+  ],
+  "conflict_issues": [],
+  "merged_rows": 2143,
+  "merged_range": [
+    "2020001",
+    "2026322"
+  ],
+  "derived_file": "m2_03_phase5/data/official_history_through_2026322.csv",
+  "derived_sha256": "7200b523444abafb7fd68e0ef38c2e0f89c9037886e7c5f35a8e3037ce38f943",
+  "original_files_modified": false,
+  "real_target_prediction_generated": false,
+  "formal_records_written": 0,
+  "formal_blindtest_N": 0
+}

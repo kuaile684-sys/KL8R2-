@@ -41,3 +41,6 @@ Deepnote项目：9eef0bbf-5313-43cb-8a21-e9c02b147b4c
 派生历史：m2_03_phase5/data/official_history_through_2026322.csv
 派生历史SHA256：7200b523444abafb7fd68e0ef38c2e0f89c9037886e7c5f35a8e3037ce38f943
 来源探测报告SHA256：442609c82c82e68c9b5ab70abee5db0a5e19845dbf8b1b08228be5ce67d153ae
+
+## 自动化交付边界补充
+当前只有P0只读Schedule。正式预测Schedule尚未创建；自动开奖获取—待核验队列—核验—累计统计的生产循环尚未部署。formal_runner.py只是P0/P1门禁后的单期预测写入器，未对真实目标运行。故本阶段不能宣称正式盲测已启动或连续自动运行已验收。

@@ -1,0 +1,64 @@
+{
+  "task": "R2-F11-M2-03-PHASE5",
+  "checked_at": "2026-12-03T06:42:00+08:00",
+  "overall_status": "BLOCKED",
+  "p0_summary": {
+    "PASS": 10,
+    "FAIL": 0,
+    "NOT RUN": 1
+  },
+  "p0_checks": {
+    "p0_1_p2_hash": "PASS",
+    "p0_2_phase4_code_version": "PASS",
+    "p0_3_ledger_physical_isolation": "PASS",
+    "p0_4_unique_issue": "PASS",
+    "p0_5_prediction_immutable": "PASS",
+    "p0_6_official_data_access": "PASS",
+    "p0_7_official_data_validation": "PASS",
+    "p0_8_source_conflict_guard": "PASS",
+    "p0_9_scheduled_run": "NOT RUN",
+    "p0_10_failure_retry_idempotency": "PASS",
+    "p0_11_restart_persistence": "PASS"
+  },
+  "formal_launch_allowed": false,
+  "p1_status": "NOT RUN",
+  "p2_real_target_prediction": "NOT RUN",
+  "formal_prediction_records": 0,
+  "formal_blindtest_N": 0,
+  "schedule": {
+    "id": "34336",
+    "notebook_id": "69c91a7db6de4948b44c02ca5ffee3c9",
+    "cron": "0 17 * * *",
+    "timezone": "Asia/Shanghai",
+    "first_run_at": "2026-12-03T17:00:00+08:00",
+    "first_run_status": "NOT RUN"
+  },
+  "deepnote_capacity_blocker": "Team Trial parallel-running-project limit reached; no upgrade attempted.",
+  "latest_official_draw": {
+    "issue": "2026322",
+    "draw_date": "2026-12-02",
+    "cross_verified_sources": [
+      "shanghai_fucai",
+      "guangxi_fucai",
+      "zhejiang_fucai"
+    ]
+  },
+  "candidate_next_issue": "2026323",
+  "candidate_next_issue_status": "OFFICIAL_CALENDAR_SUPPORTED_NOT_FORMALLY_REGISTERED",
+  "derived_history": {
+    "rows": 2143,
+    "first_issue": "2020001",
+    "last_issue": "2026322",
+    "sha256": "7200b523444abafb7fd68e0ef38c2e0f89c9037886e7c5f35a8e3037ce38f943"
+  },
+  "ledger": {
+    "path": "m2_03_phase5/data/formal_ledger.sqlite3",
+    "prediction_rows": 0,
+    "verification_rows": 0,
+    "integrity_check": "ok"
+  },
+  "test_results": {
+    "formal_ledger_isolated_tests": "19 PASS / 0 FAIL",
+    "run_id": "79eaa449-a7c2-4538-bdd8-e240aeb9d71f"
+  }
+}

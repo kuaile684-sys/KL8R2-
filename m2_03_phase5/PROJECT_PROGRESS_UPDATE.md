@@ -44,3 +44,8 @@ Deepnote项目：9eef0bbf-5313-43cb-8a21-e9c02b147b4c
 
 ## 自动化交付边界补充
 当前只有P0只读Schedule。正式预测Schedule尚未创建；自动开奖获取—待核验队列—核验—累计统计的生产循环尚未部署。formal_runner.py只是P0/P1门禁后的单期预测写入器，未对真实目标运行。故本阶段不能宣称正式盲测已启动或连续自动运行已验收。
+
+## GitHub备份
+仓库：kuaile684-sys/KL8R2-
+分支：m2-03-phase5-prelaunch-blocked
+本次PHASE5代码、派生历史CSV、来源报告、状态和进度记录已备份至该分支。更新前分支提交：7244027cab982a99ff9113662e66864794e0300d。正式SQLite账本和原始HTML响应仍保存在Deepnote项目中；GitHub提交的是代码、派生CSV、哈希清单和必要报告，不包含SQLite二进制文件或P2冻结ZIP。

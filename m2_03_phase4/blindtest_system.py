@@ -10,6 +10,7 @@ import hashlib
 import importlib.util
 import json
 import os
+import shutil
 import sqlite3
 import subprocess
 import sys
@@ -274,6 +275,37 @@ def make_synthetic_source(issue: str, draw: list[int], source_name: str):
     }
 
 
+def fetch_official_draw_readonly(project_root: Path, issue: str, timeout: int = 20):
+    """Fetch and validate one real CWL draw using the existing official adapter.
+
+    This function is intentionally not called by the simulation suite. In the
+    current environment the official endpoint previously returned HTTP 403.
+    It never falls back to a third-party or synthetic source.
+    """
+    adapter_dir = str(Path(project_root) / "m2_03_pre")
+    if adapter_dir not in sys.path:
+        sys.path.insert(0, adapter_dir)
+    try:
+        from official_data_adapter import fetch_raw, parse_kl8_payload
+        url, raw, payload = fetch_raw(timeout=timeout)
+        rows = parse_kl8_payload(payload)
+        matches = [row for row in rows if str(row["issue"]) == str(issue)]
+        if len(matches) != 1:
+            raise DataValidationError("OFFICIAL_TARGET_ISSUE_MISSING_OR_AMBIGUOUS")
+        draw = validate_draw(matches[0]["numbers"], str(issue), str(matches[0]["issue"]))
+        return {
+            "issue": str(issue),
+            "draw_numbers": draw,
+            "source": "CHINA_WELFARE_LOTTERY_OFFICIAL_CWL",
+            "source_url": url,
+            "raw_response_sha256": sha256_bytes(raw),
+            "fetched_utc": utc_now(),
+        }
+    except Exception:
+        # Preserve the source/parser error; no fallback or record write occurs.
+        raise
+
+
 def run_simulation_suite(project_root: Path):
     project_root = Path(project_root)
     p2_zip = project_root / "inputs/R2-F11-REBUILT-V2.0-P2-2.zip"
@@ -281,7 +313,8 @@ def run_simulation_suite(project_root: Path):
     run_id = str(uuid.uuid4())
     run_dir = project_root / "m2_03_phase4" / "runs" / run_id
     run_dir.mkdir(parents=True, exist_ok=False)
-    db_path = run_dir / "simulation_ledger.sqlite3"
+    db_path = project_root / "m2_03_phase4" / "data" / "simulation_ledger.sqlite3"
+    db_path.parent.mkdir(parents=True, exist_ok=True)
     issue = str(990000000 + int(run_id.replace("-", "")[:8], 16) % 90000000)
     history = [
         {"issue": issue[:-1] + str((int(issue[-1]) - 2) % 10), "date": "2099-01-01", "draw": list(range(1, 21))},
@@ -296,6 +329,7 @@ def run_simulation_suite(project_root: Path):
         try:
             detail = fn()
             test_results.append({"test": name, "status": "PASS", "detail": str(detail)})
+            return detail
         except Exception as exc:
             test_results.append({"test": name, "status": "FAIL", "detail": f"{type(exc).__name__}: {exc}"})
             raise
@@ -308,6 +342,7 @@ def run_simulation_suite(project_root: Path):
     test("T01_frozen_P2_Top11_generation", lambda: top11 if len(top11) == 11 and len(set(top11)) == 11 else (_ for _ in ()).throw(AssertionError("Top11 invalid")))
 
     ledger = Ledger(db_path)
+    baseline_stats = ledger.stats()
     prediction = {
         "target_issue": issue,
         "record_type": "SIMULATION",
@@ -455,11 +490,11 @@ def run_simulation_suite(project_root: Path):
 
     def cumulative_stats():
         stats = ledger.stats()
-        assert stats["generated_prediction_periods"] == 3
-        assert stats["verified_periods"] == 2
-        assert stats["unverified_periods"] == 1
+        assert stats["generated_prediction_periods"] == baseline_stats["generated_prediction_periods"] + 3
+        assert stats["verified_periods"] == baseline_stats["verified_periods"] + 2
+        assert stats["unverified_periods"] == baseline_stats["unverified_periods"] + 1
         assert stats["average_hit_count"] == 6.0
-        assert stats["hit_count_distribution_0_to_11"]["6"] == 2
+        assert stats["hit_count_distribution_0_to_11"]["6"] == stats["verified_periods"]
         assert stats["formal_prediction_records"] == 0 and stats["formal_blindtest_N"] == 0
         return stats
     stats = test("T12_cumulative_statistics", cumulative_stats)
@@ -469,6 +504,8 @@ def run_simulation_suite(project_root: Path):
         "SELECT result_json FROM verifications WHERE issue=?", (issue,)
     ).fetchone()[0])
     ledger.close()
+    # Snapshot the persistent project ledger into this run's evidence bundle.
+    shutil.copy2(db_path, run_dir / "simulation_ledger_snapshot.sqlite3")
 
     def restart_readback():
         child = (

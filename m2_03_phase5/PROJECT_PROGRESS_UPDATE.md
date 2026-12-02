@@ -58,3 +58,12 @@ Deepnote项目：9eef0bbf-5313-43cb-8a21-e9c02b147b4c
 - formal_runner.py: e8b90693b58dcdecc9c1723c7012f3ca62a53666e949d6646098298b1db27c4e
 - test_formal_ledger.py: 4ef45a2f46d8c5be1498f6bb608b39202ed7d79479c7f40d12d8e58b6a84dbec
 清单文件：m2_03_phase5/PHASE5_CODE_HASHES.json
+
+## 2026-12-03 07:29 本轮剩余门槛核查
+- Schedule ID 34336仍启用；计划首次执行17:00 Asia/Shanghai，当前07:29，尚未到执行时刻。
+- Notebook当前lastRunId 4b7f54e9-8bc4-46be-a775-f271fd119a86，06:39:56.822启动、06:39:56.898完成，status=stopped，代码块无输出；该Run早于计划时刻，不是Schedule运行证据，P0-9保持NOT RUN。
+- 17:10安排一次只读自动复核；复核任务只读取Schedule/Run，不会启动Run、生成预测或写账本。
+- 新增P0-12销售截止时间：PASS。快乐8当期销售20:50截止，Asia/Shanghai/UTC+8；21:30开奖，约40分钟间隔；下期开售约21:05。来源：广州福彩2026/2024公告、江门市福彩中心政府门户资料、市场监管总局中国标准时间定义、财政部2026休市公告及现行快乐8规则。
+- 节假日休市期间停止销售和开奖；具体恢复/特殊时间调整必须读取发行/销售机构提前公告，每个目标期逐期检查。
+- 当前P0：11 PASS / 0 FAIL / 1 NOT RUN；整体BLOCKED。
+- 正式预测记录0，正式N=0；本轮未生成预测，未写正式账本。

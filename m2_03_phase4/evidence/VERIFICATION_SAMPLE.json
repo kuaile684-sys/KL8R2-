@@ -1,0 +1,42 @@
+{
+  "draw_evidence_sha256": [
+    "dace9423e9e430e9dab313cb4641739c561b22eb09e13ece4a76138f8b465e5c",
+    "3a656a08b52985ad826449e81665530209d441fe5aed88c195f8ce69beab4a38"
+  ],
+  "draw_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    22,
+    23,
+    24,
+    25
+  ],
+  "draw_source": "SYNTHETIC_FIXTURE",
+  "hit_count": 6,
+  "hit_numbers": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "prediction_sha256": "c5079e9a814ac320c00e551cacf11c61bab2049e4424fe8b9de3dec4cb74a27e",
+  "record_type": "SIMULATION",
+  "target_issue": "1013208726",
+  "verified_utc": "2026-12-02T20:11:08Z"
+}

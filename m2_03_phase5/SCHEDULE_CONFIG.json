@@ -1,0 +1,11 @@
+{
+  "schedule_id": "34336",
+  "notebook_id": "69c91a7db6de4948b44c02ca5ffee3c9",
+  "name": "PHASE5-P0-READONLY-CHECK-DAILY",
+  "cron": "0 17 * * *",
+  "timezone": "Asia/Shanghai",
+  "next_run_at_utc": "2026-12-03T09:00:00Z",
+  "is_paused": false,
+  "updates_notebook": false,
+  "actual_scheduled_run_verified": false
+}

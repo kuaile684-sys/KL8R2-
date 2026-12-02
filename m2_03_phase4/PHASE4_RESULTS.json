@@ -1,0 +1,115 @@
+{
+  "task": "R2-F11-M2-03-PHASE4",
+  "overall_status": "CONDITIONAL PASS",
+  "simulation_engineering_closed_loop": "PASS",
+  "final_run_id": "920d876d-6eb2-4f69-88a8-9614e74c992e",
+  "final_batch_id": "77668a16-1e17-4f96-a755-26375bb091c0",
+  "tests": {
+    "count": 14,
+    "passed": 14,
+    "failed": 0,
+    "all_status": "PASS"
+  },
+  "p2_sha256": "8e32c1bb2d9819caebf09fa07822c9820fd1f565c472a5e05f030d25f6044808",
+  "final_sample": {
+    "fictional_issue": "1013208726",
+    "top11": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "draw": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      22,
+      23,
+      24,
+      25
+    ],
+    "hit_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "hit_count": 6,
+    "prediction_sha256": "c5079e9a814ac320c00e551cacf11c61bab2049e4424fe8b9de3dec4cb74a27e",
+    "verification_sha256": "aac9fc8644d01421e3942d7a32534aa582ccafeb90b870c134b3d71b8f99a02f"
+  },
+  "cumulative_simulation_stats": {
+    "generated_prediction_periods": 9,
+    "verified_periods": 6,
+    "average_hit_count": 6,
+    "hit_distribution_0_to_11": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 6,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "unverified_periods": 3,
+    "data_exception_and_failure_events": 12,
+    "formal_prediction_records": 0,
+    "formal_blindtest_N": 0
+  },
+  "platform": {
+    "deepnote_direct_access": "PASS",
+    "github_direct_access": "PASS",
+    "deepnote_project_integrations": [],
+    "deepnote_schedule": "NOT CONFIGURED",
+    "github_repository": "kuaile684-sys/KL8R2-",
+    "github_branch": "m2-03-phase4-simulation-mvp"
+  },
+  "blockers": {
+    "official_draw_fetch": "BLOCKED_HTTP_403_PREVIOUS_EVIDENCE; NOT RUN IN THIS PHASE",
+    "scheduled_automation": "BLOCKED_NOT_CONFIGURED",
+    "notification_delivery": "NOT RUN",
+    "worm_storage": "NOT IN SCOPE"
+  },
+  "safety": {
+    "P2_modified": false,
+    "P2_archive_overwritten": false,
+    "M2_01_modified": false,
+    "M2_02_modified": false,
+    "M2_02C_started": false,
+    "M2_04_started": false,
+    "M2_05_authorized": false,
+    "formal_prediction_records": 0,
+    "formal_blindtest_N": 0,
+    "external_paid_services_used": 0,
+    "fees_usd": 0,
+    "cloud_storage_used": false
+  },
+  "next_step": "STOP_AND_WAIT_FOR_USER_DECISION"
+}

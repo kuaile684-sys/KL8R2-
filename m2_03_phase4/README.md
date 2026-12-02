@@ -15,7 +15,7 @@ Open the Deepnote notebook **M2-03-PHASE4｜盲测系统MVP隔离闭环测试** 
 - `VERIFICATION_SAMPLE.json`
 - `CUMULATIVE_STATISTICS.json`
 - `SHA256SUMS.json`
-- `simulation_ledger.sqlite3`
+- `m2_03_phase4/data/simulation_ledger.sqlite3` (persistent simulation ledger; each run also snapshots it as `simulation_ledger_snapshot.sqlite3`)
 
 The SQLite ledger uses a unique primary key per issue, transaction locking, immutable-row triggers for predictions and verifications, and a separate failure-event table. Duplicate prediction and verification attempts are rejected. Failed validation does not modify the saved prediction, so a valid retry can proceed.
 

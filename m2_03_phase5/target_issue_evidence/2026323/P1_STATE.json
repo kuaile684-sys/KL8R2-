@@ -1,0 +1,123 @@
+{
+  "target_issue": "2026323",
+  "draw_status": "NOT_DRAWN",
+  "latest_drawn_issue": "2026322",
+  "latest_draw_status": "CROSS_VERIFIED",
+  "latest_draw_sources": [
+    {
+      "source_type": "OFFICIAL",
+      "source_id": "shanghai_fucai",
+      "issue": "2026322",
+      "raw_response_sha256": "6f77dcb178fa76098c23f61c9a5eaff1712efbe81495c50bbc3494e277bb41e1",
+      "source_url": "https://www.swlc.net.cn/lottery/kl8.html?limit=50&view=previous",
+      "retrieved_utc": "2026-12-03T09:44:58.476984+00:00"
+    },
+    {
+      "source_type": "OFFICIAL",
+      "source_id": "guangxi_fucai",
+      "issue": "2026322",
+      "raw_response_sha256": "ad753384a99a0d9ac6ea32c802a7bc919acddb4b11ea4987c78d8c8c6abefa4e",
+      "source_url": "https://www.gxcaipiao.com.cn/notice/list/kl8/1.html",
+      "retrieved_utc": "2026-12-03T09:45:01.224693+00:00"
+    }
+  ],
+  "target_issue_confirmation_status": "OFFICIAL",
+  "target_issue_source_evidence": {
+    "source_type": "OFFICIAL",
+    "source_id": "shanghai_fucai",
+    "issue": "2026323",
+    "status": "NOT_DRAWN",
+    "raw_response_sha256": "6f77dcb178fa76098c23f61c9a5eaff1712efbe81495c50bbc3494e277bb41e1",
+    "source_url": "https://www.swlc.net.cn/lottery/kl8.html?limit=50&view=previous",
+    "retrieved_utc": "2026-12-03T09:44:58.476984+00:00",
+    "evidence_basis": "CHAIN_INFERENCE_NOT_DIRECT_NOT_DRAWN_FIELD",
+    "basis": [
+      "official Shanghai page says 快乐8 every night 21:30; official Guangxi page says 每日开奖",
+      "Shanghai/Guangxi/Zhejiang official pages latest cross-verified draw is 2026322 dated 2026-12-02",
+      "official issue sequence 2026305-2026322 is consecutive and target 2026323 is the next issue",
+      "retrieval timestamp is before official 20:50 sales cutoff and 21:30 draw",
+      "2026 Ministry of Finance market closure notice contains no closure for 2026-12-03",
+      "official Guangzhou Fucai notice confirms sales cutoff 20:50"
+    ]
+  },
+  "sales_cutoff_local": "20:50:00+08:00",
+  "draw_time_local": "21:30:00+08:00",
+  "checked_at_shanghai": "2026-12-03T17:45:12.050636+08:00",
+  "sources": [
+    {
+      "source_id": "shanghai_fucai",
+      "url": "https://www.swlc.net.cn/lottery/kl8.html?limit=50&view=previous",
+      "http_status": 200,
+      "requested_at": "2026-12-03T09:44:57.133013+00:00",
+      "retrieved_at": "2026-12-03T09:44:58.476984+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "raw_response_hash": "6f77dcb178fa76098c23f61c9a5eaff1712efbe81495c50bbc3494e277bb41e1",
+      "raw_path": "m2_03_phase5/target_issue_evidence/2026323/shanghai_history.html",
+      "raw_bytes": 42374,
+      "raw_sha256": "6f77dcb178fa76098c23f61c9a5eaff1712efbe81495c50bbc3494e277bb41e1"
+    },
+    {
+      "source_id": "guangxi_fucai",
+      "url": "https://www.gxcaipiao.com.cn/notice/list/kl8/1.html",
+      "http_status": 200,
+      "requested_at": "2026-12-03T09:44:58.860892+00:00",
+      "retrieved_at": "2026-12-03T09:45:01.224693+00:00",
+      "content_type": "text/html",
+      "raw_response_hash": "ad753384a99a0d9ac6ea32c802a7bc919acddb4b11ea4987c78d8c8c6abefa4e",
+      "raw_path": "m2_03_phase5/target_issue_evidence/2026323/guangxi_page1.html",
+      "raw_bytes": 32677,
+      "raw_sha256": "ad753384a99a0d9ac6ea32c802a7bc919acddb4b11ea4987c78d8c8c6abefa4e"
+    },
+    {
+      "source_id": "guangxi_fucai",
+      "url": "https://www.gxcaipiao.com.cn/notice/list/kl8/2.html",
+      "http_status": 200,
+      "requested_at": "2026-12-03T09:45:01.540797+00:00",
+      "retrieved_at": "2026-12-03T09:45:03.710578+00:00",
+      "content_type": "text/html;charset=UTF-8",
+      "raw_response_hash": "c351fef2ba1d61bef655c9ac43c2518989a3971b43b5f4d11ba80c2e3b06463a",
+      "raw_path": "m2_03_phase5/target_issue_evidence/2026323/guangxi_page2.html",
+      "raw_bytes": 32685,
+      "raw_sha256": "c351fef2ba1d61bef655c9ac43c2518989a3971b43b5f4d11ba80c2e3b06463a"
+    },
+    {
+      "source_id": "zhejiang_fucai",
+      "url": "https://zjflcp.zjol.com.cn/fcweb/index.html",
+      "http_status": 200,
+      "requested_at": "2026-12-03T09:45:04.004530+00:00",
+      "retrieved_at": "2026-12-03T09:45:05.082285+00:00",
+      "content_type": "text/html;charset=UTF-8",
+      "raw_response_hash": "9fa5febfc342f86e3c41f1b93b359b1c167231368b691ef609543aca6246fc02",
+      "raw_path": "m2_03_phase5/target_issue_evidence/2026323/zhejiang_current.html",
+      "raw_bytes": 8695,
+      "raw_sha256": "9fa5febfc342f86e3c41f1b93b359b1c167231368b691ef609543aca6246fc02"
+    },
+    {
+      "source_id": "cwl_national",
+      "url": "https://www.mof.gov.cn/gp/xxgkml/zhs/202512/t20251225_3980248.htm",
+      "http_status": 200,
+      "requested_at": "2026-12-03T09:45:05.424864+00:00",
+      "retrieved_at": "2026-12-03T09:45:07.219044+00:00",
+      "content_type": "text/html",
+      "raw_response_hash": "ee2903ab30e9ec7aa734e9d7be23c5e33385c22e5411ff73afb280a7e6869b2d",
+      "raw_path": "m2_03_phase5/target_issue_evidence/2026323/mof_2026_market_closure.html",
+      "raw_bytes": 10192,
+      "raw_sha256": "ee2903ab30e9ec7aa734e9d7be23c5e33385c22e5411ff73afb280a7e6869b2d"
+    },
+    {
+      "source_id": "guangdong_fucai",
+      "url": "https://mzj.gz.gov.cn/gzfcw/tzgg/content/post_10766004.html",
+      "http_status": 200,
+      "requested_at": "2026-12-03T09:45:07.494477+00:00",
+      "retrieved_at": "2026-12-03T09:45:11.238693+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "raw_response_hash": "a1d3d9a81f63e92fa0f8bb47c95063f0ef760da767071125729ea6deef861957",
+      "raw_path": "m2_03_phase5/target_issue_evidence/2026323/official_sales_cutoff_notice.html",
+      "raw_bytes": 24299,
+      "raw_sha256": "a1d3d9a81f63e92fa0f8bb47c95063f0ef760da767071125729ea6deef861957"
+    }
+  ],
+  "issue_schedule_basis": "official daily draw schedule + contiguous official issue sequence",
+  "direct_not_drawn_field_present": false,
+  "official_issue_state_sha256": "75a29ca7a9cacac1afd9e2b8036a9164c612c9a66e4918e28338c90f359f3d70"
+}

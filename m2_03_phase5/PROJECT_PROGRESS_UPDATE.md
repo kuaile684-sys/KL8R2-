@@ -80,3 +80,5 @@ Deepnote项目：9eef0bbf-5313-43cb-8a21-e9c02b147b4c
 - GitHub branch m2-03-phase5-prelaunch-blocked；runner修复commit f9c1784194169d215c060b58cf6a843c12b8e9f1；证据归档提交后续登记。
 - 当前：PHASE5正式盲测RUNNING；非算法有效性结论。开奖后核验采用操作员执行FormalLedger.verify_prediction，自动开奖核验Schedule未部署；本阶段停止扩展。
 - 授权边界：冻结P2和原始历史数据不变；不升级Deepnote、不引入付费服务、不进行投注；不生成已开奖期预测。
+
+- 开奖后核验Notebook：`64d849be86174d5cbb4a753636aff246`（人工触发，双官方源一致后写入核验；未发布/冲突fail-closed；不宣称自动Schedule已部署）。

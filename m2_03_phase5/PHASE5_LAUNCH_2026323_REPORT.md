@@ -19,3 +19,5 @@
 - 正式盲测N=0（尚未开奖核验）；开奖结果核验待官方2026323开奖后执行。
 - 连续自动预测/自动开奖核验Schedule未部署；首期开奖后按已存正式Top11、官方双源原始响应和FormalLedger.verify_prediction执行核验，不伪造命中数。
 - 当前状态：PHASE5正式盲测已启动，RUNNING；非算法有效性结论。
+
+- 开奖后核验入口已准备：Deepnote Notebook `64d849be86174d5cbb4a753636aff246`；开奖后人工触发，抓取上海/广西官方页，要求期号2026323双源号码与日期一致，再调用`FormalLedger.verify_prediction`。若尚未发布或冲突，fail-closed并记失败事件，不写命中结果。未部署自动核验Schedule。

@@ -67,3 +67,16 @@ Deepnote项目：9eef0bbf-5313-43cb-8a21-e9c02b147b4c
 - 节假日休市期间停止销售和开奖；具体恢复/特殊时间调整必须读取发行/销售机构提前公告，每个目标期逐期检查。
 - 当前P0：11 PASS / 0 FAIL / 1 NOT RUN；整体BLOCKED。
 - 正式预测记录0，正式N=0；本轮未生成预测，未写正式账本。
+
+
+## 2026-12-03 PHASE5 首期正式启动检查点
+- 已完成：P0 Schedule首次计划Run成功（Deepnote Run 688c280c-f963-4cff-8350-a5d9cc639917）；P0所有12项PASS。
+- P1：2026323 PASS（官方链证据；没有直接NOT_DRAWN字段，按官方每日开奖安排+2026322最新期三源一致+连续期号+当日早于20:50销售截止+财政部休市公告链判定）。原始响应、时间、URL和SHA256存档在 target_issue_evidence/2026323/。
+- 正式Runner路径拼接发现TypeError并修复为Path / f-string；隔离临时目录端到端生成Top11并写测试ledger PASS，测试ledger不触碰正式库。
+- 首期2026323于北京时间2026-12-03 17:45:17生成Top11=[27,53,12,2,73,57,13,1,11,5,7]，正式账本唯一记录SHA256=5bca238ba6f7d1a8a40c0be59a8be9f7c548fd6ba8d8a9c723d988e2eff392fa，immutable触发器通过。
+- 正式预测计数1；开奖核验N=0；开奖后双官方源核验尚待执行。未补录历史期。
+- 冻结P2 SHA256保持8e32c1bb2d9819caebf09fa07822c9820fd1f565c472a5e05f030d25f6044808；冻结核心/参数未改。
+- Deepnote launch run=9b32171c-9329-4996-8f44-9bd6ec8d051b；ledger integrity_check=ok。
+- GitHub branch m2-03-phase5-prelaunch-blocked；runner修复commit f9c1784194169d215c060b58cf6a843c12b8e9f1；证据归档提交后续登记。
+- 当前：PHASE5正式盲测RUNNING；非算法有效性结论。开奖后核验采用操作员执行FormalLedger.verify_prediction，自动开奖核验Schedule未部署；本阶段停止扩展。
+- 授权边界：冻结P2和原始历史数据不变；不升级Deepnote、不引入付费服务、不进行投注；不生成已开奖期预测。

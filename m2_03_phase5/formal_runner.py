@@ -45,7 +45,7 @@ def generate_formal_prediction(project_root: Path, p0_gate: dict, p1_state: dict
     issue_state_hash=sha256_bytes(canonical_json({k:v for k,v in p1_state.items() if k!="official_issue_state_sha256"}))
     if p1_state.get("official_issue_state_sha256")!=issue_state_hash:
         raise GateBlocked("OFFICIAL_ISSUE_STATE_HASH_MISMATCH")
-    history_path=project_root/"m2_03_phase5/data/official_history_through_"+latest_issue+".csv"
+    history_path=project_root / f"m2_03_phase5/data/official_history_through_{latest_issue}.csv"
     if not history_path.exists(): raise GateBlocked("OFFICIAL_HISTORY_FILE_MISSING")
     history_hash=sha256_bytes(history_path.read_bytes())
     history=load_history(history_path)

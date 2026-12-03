@@ -1,21 +1,26 @@
 {
-  "status": "NOT RUN",
-  "latest_official_draw_issue": "2026322",
-  "latest_official_draw_date": "2026-12-02",
-  "candidate_next_issue": "2026323",
-  "candidate_status": "OFFICIAL_SEQUENCE_SUPPORTED_NOT_FORMALLY_REGISTERED",
-  "evidence": {
-    "latest_draw": "上海福彩、广西福彩官方开奖页均显示2026322期于2026-12-02开奖；最新数据与三官方源交叉一致。",
-    "daily_schedule": "上海福彩官方开奖页说明快乐8每晚21:30开奖。",
-    "market_closure": "财政部2026年彩票市场休市安排仅列春节2026-02-14至02-23、国庆2026-10-01至10-04；2026-12-03不在休市区间。",
-    "sequence": "Deepnote派生历史数据2026305—2026322期号连续，日期连续；下一期号候选为2026323。"
-  },
-  "evidence_urls": [
-    "https://www.swlc.net.cn/lottery/kl8.html?view=previous",
-    "https://www.gxcaipiao.com.cn/notice/list/kl8/1.html",
-    "https://www.mof.gov.cn/gp/xxgkml/zhs/202512/t20251225_3980248.htm"
+  "status": "PASS",
+  "target_issue": "2026323",
+  "target_draw_status": "NOT_DRAWN_BY_OFFICIAL_CHAIN_EVIDENCE",
+  "direct_official_not_drawn_field": false,
+  "latest_drawn_issue": "2026322",
+  "latest_draw_cross_verified": true,
+  "checked_at_shanghai": "2026-12-03T17:45:15.915163+08:00",
+  "p1_state_sha256": "f5db40b548566dfce4e3d9ff77d651e97f8506f47790ca8f2210804d6bcd78cf",
+  "p1_state_path": "m2_03_phase5/target_issue_evidence/2026323/P1_STATE.json",
+  "basis": [
+    "Official Shanghai/Guangxi pages show daily/nightly 21:30 draw schedule",
+    "2026322 latest official result cross-verified across Shanghai, Guangxi, Zhejiang",
+    "official issue sequence 2026305–2026322 is consecutive; 2026323 is next",
+    "current retrieval before 20:50 sales cutoff",
+    "2026 Ministry of Finance closure schedule has no closure for 2026-12-03",
+    "official sales agency notice verifies 20:50 cutoff"
   ],
-  "reason": "P0-9首次真实定时运行尚未成功，按用户规定P1不得正式启动。候选期号证据尚未在Deepnote内完成本轮原始响应哈希归档；正式runner仍要求目标期官方证据哈希。",
-  "formal_target_issue": null,
-  "formal_prediction_generated": false
+  "sources": [
+    "shanghai_fucai",
+    "guangxi_fucai",
+    "zhejiang_fucai",
+    "Ministry of Finance 2026 market-closure notice",
+    "Guangzhou Fucai official sales cutoff notice"
+  ]
 }

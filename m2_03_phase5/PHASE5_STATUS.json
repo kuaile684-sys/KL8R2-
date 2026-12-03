@@ -1,11 +1,11 @@
 {
   "task": "R2-F11-M2-03-PHASE5",
-  "checked_at": "2026-12-03T07:29:20+08:00",
-  "overall_status": "BLOCKED",
+  "checked_at": "2026-12-03T17:46:23+08:00",
+  "overall_status": "RUNNING",
   "p0_summary": {
-    "PASS": 11,
+    "PASS": 12,
     "FAIL": 0,
-    "NOT RUN": 1,
+    "NOT RUN": 0,
     "UNKNOWN": 0
   },
   "p0_checks": {
@@ -17,28 +17,17 @@
     "p0_6_official_data_access": "PASS",
     "p0_7_official_data_validation": "PASS",
     "p0_8_source_conflict_guard": "PASS",
-    "p0_9_scheduled_run": "NOT RUN",
+    "p0_9_scheduled_run": "PASS",
     "p0_10_failure_retry_idempotency": "PASS",
     "p0_11_restart_persistence": "PASS",
     "p0_12_sales_cutoff_compliance": "PASS"
   },
-  "formal_launch_allowed": false,
-  "p1_status": "NOT RUN",
-  "p2_real_target_prediction": "NOT RUN",
-  "formal_prediction_records": 0,
+  "p1_status": "PASS_CHAIN_EVIDENCE",
+  "first_formal_issue": "2026323",
+  "first_prediction_generated_shanghai": "2026-12-03T17:45:17+08:00",
+  "first_prediction_sha256": "5bca238ba6f7d1a8a40c0be59a8be9f7c548fd6ba8d8a9c723d988e2eff392fa",
+  "formal_prediction_records": 1,
   "formal_blindtest_N": 0,
-  "schedule": {
-    "id": "34336",
-    "notebook_id": "69c91a7db6de4948b44c02ca5ffee3c9",
-    "cron": "0 17 * * *",
-    "timezone": "Asia/Shanghai",
-    "first_run_at": "2026-12-03T17:00:00+08:00",
-    "first_run_status": "NOT RUN YET",
-    "current_last_run_id": "4b7f54e9-8bc4-46be-a775-f271fd119a86",
-    "current_last_run_status": "stopped",
-    "current_last_run_classification": "Pre-schedule run; not the scheduled 17:00 execution; no outputs."
-  },
-  "deepnote_capacity_blocker": "Team Trial parallel-running-project limit reached; no upgrade attempted.",
   "latest_official_draw": {
     "issue": "2026322",
     "draw_date": "2026-12-02",
@@ -48,35 +37,23 @@
       "zhejiang_fucai"
     ]
   },
-  "candidate_next_issue": "2026323",
-  "candidate_next_issue_status": "OFFICIAL_CALENDAR_SUPPORTED_NOT_FORMALLY_REGISTERED",
-  "derived_history": {
-    "rows": 2143,
-    "first_issue": "2020001",
-    "last_issue": "2026322",
-    "sha256": "7200b523444abafb7fd68e0ef38c2e0f89c9037886e7c5f35a8e3037ce38f943"
+  "official_chain_target_issue_evidence": "2026323 inferred from official daily schedule + consecutive verified issue sequence; no direct NOT_DRAWN field",
+  "p2_sha256": "8e32c1bb2d9819caebf09fa07822c9820fd1f565c472a5e05f030d25f6044808",
+  "formal_runner_sha256": "2e7963f5cdba95f78fb6a9f8fbdaba9b711bac16a7e0e1773c846d2ab567d6db",
+  "deepnote": {
+    "project_id": "9eef0bbf-5313-43cb-8a21-e9c02b147b4c",
+    "launch_notebook_id": "d05b4aff6a244ceea4e18ccf230fdb36",
+    "formal_run_id": "9b32171c-9329-4996-8f44-9bd6ec8d051b",
+    "runner_uuid": "R2F11-PHASE5-2026323-5a9aab60-652e-44cf-9bde-7990acc125cb"
   },
   "ledger": {
     "path": "m2_03_phase5/data/formal_ledger.sqlite3",
-    "prediction_rows": 0,
+    "prediction_rows": 1,
     "verification_rows": 0,
-    "integrity_check": "ok"
+    "failures": 0,
+    "integrity_check": "ok",
+    "immutable_update_delete_triggers": "PASS"
   },
-  "test_results": {
-    "formal_ledger_isolated_tests": "19 PASS / 0 FAIL",
-    "run_id": "79eaa449-a7c2-4538-bdd8-e240aeb9d71f"
-  },
-  "automatic_verification_cycle": "NOT DEPLOYED",
-  "formal_prediction_schedule": "NOT CREATED",
-  "formal_runner_scope": "P0/P1-gated single-period prediction writer only",
-  "sales_cutoff": {
-    "status": "PASS",
-    "time": "20:50",
-    "timezone": "Asia/Shanghai",
-    "utc_offset": "+08:00",
-    "draw_time": "21:30",
-    "holiday_adjustment": "Market-closure days stop sales and draws; official adjustments must be announced in advance; check official notice for every target date.",
-    "evidence_file": "m2_03_phase5/SALES_CUTOFF_EVIDENCE.md"
-  },
-  "automation_check_scheduled": "2026-12-03T17:10:00+08:00"
+  "automatic_postdraw_verification": "NOT_DEPLOYED; operator execution planned after official result",
+  "no_historical_backfill": true
 }

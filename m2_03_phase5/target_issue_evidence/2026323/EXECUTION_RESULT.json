@@ -1,0 +1,155 @@
+{
+  "status": "FORMAL_PREDICTION_GENERATED_AND_LOCKED",
+  "target_issue": "2026323",
+  "checked_at_shanghai": "2026-12-03T17:45:15.915163+08:00",
+  "P1": "PASS_CHAIN_EVIDENCE",
+  "direct_target_not_drawn_field": false,
+  "latest_draw_issue": "2026322",
+  "latest_draw_cross_verified": true,
+  "official_raw_evidence": [
+    {
+      "source_id": "shanghai_fucai",
+      "url": "https://www.swlc.net.cn/lottery/kl8.html?limit=50&view=previous",
+      "http_status": 200,
+      "requested_at": "2026-12-03T09:44:57.133013+00:00",
+      "retrieved_at": "2026-12-03T09:44:58.476984+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "raw_response_hash": "6f77dcb178fa76098c23f61c9a5eaff1712efbe81495c50bbc3494e277bb41e1",
+      "raw_path": "m2_03_phase5/target_issue_evidence/2026323/shanghai_history.html",
+      "raw_bytes": 42374,
+      "raw_sha256": "6f77dcb178fa76098c23f61c9a5eaff1712efbe81495c50bbc3494e277bb41e1"
+    },
+    {
+      "source_id": "guangxi_fucai",
+      "url": "https://www.gxcaipiao.com.cn/notice/list/kl8/1.html",
+      "http_status": 200,
+      "requested_at": "2026-12-03T09:44:58.860892+00:00",
+      "retrieved_at": "2026-12-03T09:45:01.224693+00:00",
+      "content_type": "text/html",
+      "raw_response_hash": "ad753384a99a0d9ac6ea32c802a7bc919acddb4b11ea4987c78d8c8c6abefa4e",
+      "raw_path": "m2_03_phase5/target_issue_evidence/2026323/guangxi_page1.html",
+      "raw_bytes": 32677,
+      "raw_sha256": "ad753384a99a0d9ac6ea32c802a7bc919acddb4b11ea4987c78d8c8c6abefa4e"
+    },
+    {
+      "source_id": "guangxi_fucai",
+      "url": "https://www.gxcaipiao.com.cn/notice/list/kl8/2.html",
+      "http_status": 200,
+      "requested_at": "2026-12-03T09:45:01.540797+00:00",
+      "retrieved_at": "2026-12-03T09:45:03.710578+00:00",
+      "content_type": "text/html;charset=UTF-8",
+      "raw_response_hash": "c351fef2ba1d61bef655c9ac43c2518989a3971b43b5f4d11ba80c2e3b06463a",
+      "raw_path": "m2_03_phase5/target_issue_evidence/2026323/guangxi_page2.html",
+      "raw_bytes": 32685,
+      "raw_sha256": "c351fef2ba1d61bef655c9ac43c2518989a3971b43b5f4d11ba80c2e3b06463a"
+    },
+    {
+      "source_id": "zhejiang_fucai",
+      "url": "https://zjflcp.zjol.com.cn/fcweb/index.html",
+      "http_status": 200,
+      "requested_at": "2026-12-03T09:45:04.004530+00:00",
+      "retrieved_at": "2026-12-03T09:45:05.082285+00:00",
+      "content_type": "text/html;charset=UTF-8",
+      "raw_response_hash": "9fa5febfc342f86e3c41f1b93b359b1c167231368b691ef609543aca6246fc02",
+      "raw_path": "m2_03_phase5/target_issue_evidence/2026323/zhejiang_current.html",
+      "raw_bytes": 8695,
+      "raw_sha256": "9fa5febfc342f86e3c41f1b93b359b1c167231368b691ef609543aca6246fc02"
+    },
+    {
+      "source_id": "cwl_national",
+      "url": "https://www.mof.gov.cn/gp/xxgkml/zhs/202512/t20251225_3980248.htm",
+      "http_status": 200,
+      "requested_at": "2026-12-03T09:45:05.424864+00:00",
+      "retrieved_at": "2026-12-03T09:45:07.219044+00:00",
+      "content_type": "text/html",
+      "raw_response_hash": "ee2903ab30e9ec7aa734e9d7be23c5e33385c22e5411ff73afb280a7e6869b2d",
+      "raw_path": "m2_03_phase5/target_issue_evidence/2026323/mof_2026_market_closure.html",
+      "raw_bytes": 10192,
+      "raw_sha256": "ee2903ab30e9ec7aa734e9d7be23c5e33385c22e5411ff73afb280a7e6869b2d"
+    },
+    {
+      "source_id": "guangdong_fucai",
+      "url": "https://mzj.gz.gov.cn/gzfcw/tzgg/content/post_10766004.html",
+      "http_status": 200,
+      "requested_at": "2026-12-03T09:45:07.494477+00:00",
+      "retrieved_at": "2026-12-03T09:45:11.238693+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "raw_response_hash": "a1d3d9a81f63e92fa0f8bb47c95063f0ef760da767071125729ea6deef861957",
+      "raw_path": "m2_03_phase5/target_issue_evidence/2026323/official_sales_cutoff_notice.html",
+      "raw_bytes": 24299,
+      "raw_sha256": "a1d3d9a81f63e92fa0f8bb47c95063f0ef760da767071125729ea6deef861957"
+    }
+  ],
+  "p1_state_path": "m2_03_phase5/target_issue_evidence/2026323/P1_STATE.json",
+  "p1_state_sha256": "f5db40b548566dfce4e3d9ff77d651e97f8506f47790ca8f2210804d6bcd78cf",
+  "gate_manifest_path": "m2_03_phase5/target_issue_evidence/2026323/GATE_MANIFEST.json",
+  "isolated_runner_e2e": {
+    "status": "PASS",
+    "top11": [
+      27,
+      53,
+      12,
+      2,
+      73,
+      57,
+      13,
+      1,
+      11,
+      5,
+      7
+    ],
+    "prediction_sha256": "ee50a7f5d2452182f741f97a1a3be616af345703e8c9ad491fe389b45ce7bbde",
+    "temporary_ledger_only": true
+  },
+  "formal_runner_run_id": "R2F11-PHASE5-2026323-5a9aab60-652e-44cf-9bde-7990acc125cb",
+  "deepnote_run_id": "9b32171c-9329-4996-8f44-9bd6ec8d051b",
+  "formal_prediction": {
+    "issue": "2026323",
+    "top11": [
+      27,
+      53,
+      12,
+      2,
+      73,
+      57,
+      13,
+      1,
+      11,
+      5,
+      7
+    ],
+    "generated_utc": "2026-12-03T09:45:17Z",
+    "generated_shanghai": "2026-12-03T17:45:17+08:00",
+    "prediction_sha256": "5bca238ba6f7d1a8a40c0be59a8be9f7c548fd6ba8d8a9c723d988e2eff392fa",
+    "formal_record_type": "FORMAL"
+  },
+  "formal_ledger": {
+    "path": "m2_03_phase5/data/formal_ledger.sqlite3",
+    "pre_counts": {
+      "predictions": 0,
+      "verifications": 0,
+      "failures": 0
+    },
+    "pre_integrity": "ok",
+    "post_counts": {
+      "formal_prediction_periods": 1,
+      "formal_blindtest_N": 0
+    },
+    "post_integrity": "ok",
+    "row": [
+      "2026323",
+      "5bca238ba6f7d1a8a40c0be59a8be9f7c548fd6ba8d8a9c723d988e2eff392fa",
+      "FORMAL",
+      "2026-12-03T09:45:17Z"
+    ],
+    "record_locked_by_immutable_triggers": true
+  },
+  "p2_sha256": "8e32c1bb2d9819caebf09fa07822c9820fd1f565c472a5e05f030d25f6044808",
+  "history_sha256": "7200b523444abafb7fd68e0ef38c2e0f89c9037886e7c5f35a8e3037ce38f943",
+  "formal_verification": "PENDING_AFTER_OFFICIAL_DRAW; no result fabricated",
+  "formal_runner_source_sha256": "2e7963f5cdba95f78fb6a9f8fbdaba9b711bac16a7e0e1773c846d2ab567d6db",
+  "formal_runner_source_path": "m2_03_phase5/formal_runner.py",
+  "runner_path_bugfix": "Path join corrected from Path + str to f-string path construction; frozen P2 core untouched.",
+  "deepnote_notebook_id": "d05b4aff6a244ceea4e18ccf230fdb36",
+  "deepnote_execution_completed_utc": "2026-12-03T09:45:21.051Z"
+}
